@@ -146,7 +146,7 @@
 
     /* ---- Coin burst on donate ---- */
     (function initCoinBurst() {
-        const btn = document.getElementById('donateBtn');
+        const btn = document.querySelector('.btn--donate');
         if (!btn) return;
 
         const coins = ['🪙', '⭐', '✨', '🔥'];
@@ -208,7 +208,7 @@
     (function initTilt() {
         if (!finePointer.matches) return;
 
-        const card = document.getElementById('supportCard');
+        const card = document.querySelector('.support');
         if (!card) return;
 
         card.addEventListener('mousemove', function (e) {
@@ -230,23 +230,23 @@
 
     /* ---- Donation progress ---- */
     (function initProgress() {
-        const fill = document.getElementById('progressFill');
-        const track = document.getElementById('progressTrack');
-        const pctEl = document.getElementById('progressPct');
-        const leftEl = document.getElementById('progressLeft');
-        const raisedEl = document.getElementById('raisedAmount');
-        const goalEl = document.getElementById('goalAmount');
+        const fill = document.querySelector('.progress__bar');
+        const track = document.querySelector('.progress');
+        const pctEl = document.querySelector('.js-pct');
+        const leftEl = document.querySelector('.js-missing');
+        const raisedEl = document.querySelector('.js-raised');
+        const goalEl = document.querySelector('.js-goal');
         if (!fill || !track || !pctEl || !leftEl) return;
 
-        const raised = parseFloat(fill.dataset.raised) || 0;
-        const goal = parseFloat(fill.dataset.goal) || 0;
+        const raised = parseFloat(track.dataset.raised) || 0;
+        const goal = parseFloat(track.dataset.goal) || 0;
         if (goal <= 0) return;
 
         const percent = Math.min(100, Math.round((raised / goal) * 100));
         const format = (value) => Math.round(value).toLocaleString('it-IT') + '€';
 
         if (raisedEl) raisedEl.textContent = format(raised);
-        if (goalEl) goalEl.textContent = '/ ' + format(goal);
+        if (goalEl) goalEl.textContent = format(goal);
 
         track.setAttribute('aria-valuemax', String(goal));
         track.setAttribute('aria-valuenow', String(raised));
@@ -260,7 +260,7 @@
 
             fill.style.width = percent + '%';
             pctEl.textContent = percent + '%';
-            leftEl.textContent = 'Mancano ' + format(goal - raised);
+            leftEl.textContent = format(goal - raised);
 
             if (!canAnimate()) {
                 pctEl.textContent = percent + '%';
