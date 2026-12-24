@@ -290,7 +290,7 @@
                 });
             }, { threshold: 0.3 });
 
-            observer.observe(fill.closest('.progress-block'));
+            observer.observe(track);
         } else {
             animate();
         }
@@ -298,8 +298,8 @@
 
     /* ---- Active section in top nav ---- */
     (function initScrollSpy() {
-        const sections = document.querySelectorAll('#social, #setup, #supporta');
-        const links = document.querySelectorAll('.topnav a[href^="#"]');
+        const sections = document.querySelectorAll('#social, #setup, #supporto');
+        const links = document.querySelectorAll('.topbar__nav a[href^="#"]');
         if (!sections.length || !links.length || !('IntersectionObserver' in window)) return;
 
         const map = new Map();
