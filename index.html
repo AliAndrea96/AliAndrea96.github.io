@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nezu — Streamer & Content Creator</title>
-    <meta name="description" content="Nezu, streamer italiano: live di GTA V su Twitch e Kick, clip su YouTube e TikTok, community su Discord. Sostieni il nuovo PC da gaming.">
+    <title>Nezu_ITA — Storie forti. Gameplay belli.</title>
+    <meta name="description" content="Nezu_ITA, content creator italiano: serie complete, Shorts e live con la community. Giochi con storia e gameplay belli, vissuti fino in fondo.">
     <meta name="theme-color" content="#141519">
     <link rel="canonical" href="https://aliandrea96.github.io/">
 
@@ -16,331 +16,262 @@
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Nezu">
     <meta property="og:locale" content="it_IT">
-    <meta property="og:title" content="Nezu — Streamer & Content Creator">
-    <meta property="og:description" content="Live di GTA V su Twitch e Kick, clip e community. Sostieni il nuovo PC da gaming.">
+    <meta property="og:title" content="Nezu_ITA — Storie forti. Gameplay belli.">
+    <meta property="og:description" content="Serie complete, Shorts e live con la community. Storie forti, gameplay belli.">
     <meta property="og:url" content="https://aliandrea96.github.io/">
     <meta property="og:image" content="https://aliandrea96.github.io/og-image.jpg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="Nezu — content creator e streamer, live di GTA V su Twitch e Kick">
+    <meta property="og:image:alt" content="Nezu_ITA — content creator, serie complete, Shorts e live">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Nezu — Streamer & Content Creator">
-    <meta name="twitter:description" content="Live di GTA V su Twitch e Kick, clip e community. Sostieni il nuovo PC da gaming.">
+    <meta name="twitter:title" content="Nezu_ITA — Storie forti. Gameplay belli.">
+    <meta name="twitter:description" content="Serie complete, Shorts e live con la community. Storie forti, gameplay belli.">
     <meta name="twitter:image" content="https://aliandrea96.github.io/og-image.jpg">
 
     <!-- Font -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
-
     <link rel="stylesheet" href="style.css">
 
+    <!-- Dati strutturati -->
     <script type="application/ld+json">
     {
-        "@context": "https://schema.org",
-        "@type": "Person",
-        "name": "Nezu",
-        "alternateName": "nezu_ita",
-        "url": "https://aliandrea96.github.io/",
-        "image": "https://aliandrea96.github.io/Logo.jpg",
-        "description": "Streamer e content creator italiano: GTA V su Twitch e Kick.",
-        "sameAs": [
-            "https://www.twitch.tv/nezu_ita",
-            "https://kick.com/nezu-ita",
-            "https://www.youtube.com/@Nezu_ITA",
-            "https://www.tiktok.com/@nezu_ita",
-            "https://www.instagram.com/andrea_alii"
-        ]
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Nezu",
+      "alternateName": "Nezu_ITA",
+      "url": "https://aliandrea96.github.io/",
+      "image": "https://aliandrea96.github.io/Logo.jpg",
+      "description": "Content creator italiano: serie complete, Shorts e live con la community.",
+      "sameAs": [
+        "https://www.youtube.com/@Nezu_ITA",
+        "https://www.tiktok.com/@nezu_ita",
+        "https://www.twitch.tv/nezu_ita",
+        "https://www.instagram.com/nezu_ita/",
+        "https://kick.com/nezu-ita"
+      ]
     }
     </script>
 </head>
 <body>
-    <a class="skip-link" href="#top">Vai al contenuto</a>
 
-    <div class="bg-gradient" aria-hidden="true"></div>
-    <canvas id="particles" aria-hidden="true"></canvas>
+    <div class="ambient" aria-hidden="true">
+        <div class="ambient__grid"></div>
+        <div class="ambient__glow ambient__glow--red"></div>
+        <div class="ambient__glow ambient__glow--cyan"></div>
+        <div class="ambient__noise"></div>
+    </div>
 
     <header class="topbar">
-        <div class="topbar-inner">
-            <a class="brand" href="#top">
-                <img src="Logo.jpg" alt="" width="30" height="30">
-                <span>Nezu</span>
-            </a>
-            <nav class="topnav" aria-label="Navigazione principale">
-                <a href="#social">Social</a>
-                <a href="#setup">Setup</a>
-                <a href="#supporta" class="topnav-cta">Supporta</a>
-            </nav>
-        </div>
+        <a class="brand" href="#top" aria-label="Nezu, torna all'inizio">
+            <img src="Logo.jpg" alt="" class="brand__logo" width="38" height="38">
+            <span class="brand__name">NEZU<span class="brand__dot">_ITA</span></span>
+        </a>
+        <nav class="topbar__nav" aria-label="Sezioni">
+            <a href="#social">Social</a>
+            <a href="#setup">Setup</a>
+            <a href="#supporto" class="topbar__cta">Supporto</a>
+        </nav>
     </header>
 
-    <main id="top" class="container" tabindex="-1">
+    <main id="top">
 
-        <!-- Hero -->
-        <section class="hero fade-in">
-            <div class="avatar-wrapper">
-                <div class="avatar-glow" aria-hidden="true"></div>
-                <div class="avatar">
-                    <img src="Logo.jpg" alt="Logo di Nezu" width="180" height="180">
-                </div>
+        <!-- ================= HERO ================= -->
+        <section class="hero">
+            <div class="hero__visual reveal">
+                <div class="hero__ring" aria-hidden="true"></div>
+                <img src="Logo.jpg" alt="Logo di Nezu" class="hero__logo" width="180" height="180">
             </div>
 
-            <p class="hero-kicker"><span class="kicker-dot" aria-hidden="true"></span>Content Creator · Streamer</p>
-            <h1 class="hero-name">Nezu</h1>
-            <p class="hero-bio">Live di GTA&nbsp;V su Twitch e Kick, clip e una community che cresce ogni giorno. Il setup cresce insieme a noi.</p>
+            <p class="eyebrow reveal"><span class="eyebrow__dot" aria-hidden="true"></span> Content Creator · Italia</p>
+            <h1 class="hero__title reveal">NEZU<span class="accent">_ITA</span></h1>
+            <p class="hero__bio reveal">
+                Serie complete, Shorts e live con la community. Giochi con storia e gameplay belli, vissuti fino in fondo insieme a voi.
+            </p>
 
-            <div class="hero-actions">
-                <a class="btn btn-primary" href="https://www.twitch.tv/nezu_ita" target="_blank" rel="noopener">
-                    <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M11.571 4.714h1.715v5.143H11.57zm4.715 0H18v5.143h-1.714zM6 0L1.714 4.286v15.428h5.143V24l4.286-4.286h3.428L22.286 12V0zm14.571 11.143l-3.428 3.428h-3.429l-3 3v-3H6.857V1.714h13.714z"/></svg>
-                    Guarda la live
+            <div class="hero__actions reveal">
+                <a class="btn btn--primary" href="https://www.youtube.com/@Nezu_ITA" target="_blank" rel="noopener">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M23.5 6.19a3.02 3.02 0 0 0-2.12-2.14C19.5 3.55 12 3.55 12 3.55s-7.5 0-9.38.5A3.02 3.02 0 0 0 .5 6.19C0 8.07 0 12 0 12s0 3.93.5 5.81a3.02 3.02 0 0 0 2.12 2.14c1.88.5 9.38.5 9.38.5s7.5 0 9.38-.5a3.02 3.02 0 0 0 2.12-2.14C24 15.93 24 12 24 12s0-3.93-.5-5.81zM9.55 15.57V8.43L15.82 12l-6.27 3.57z"/></svg>
+                    Guarda su YouTube
                 </a>
-                <a class="btn btn-ghost" href="https://discord.gg/kYhjKGtrPJ" target="_blank" rel="noopener">
-                    <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.317 4.3698a19.7913 19.7913 0 00-4.8851-1.5152.0741.0741 0 00-.0785.0371c-.211.3753-.4447.8648-.6083 1.2495-1.8447-.2762-3.68-.2762-5.4868 0-.1636-.3933-.4058-.8742-.6177-1.2495a.077.077 0 00-.0785-.037 19.7363 19.7363 0 00-4.8852 1.515.0699.0699 0 00-.0321.0277C.5334 9.0458-.319 13.5799.0992 18.0578a.0824.0824 0 00.0312.0561c2.0528 1.5076 4.0413 2.4228 5.9929 3.0294a.0777.0777 0 00.0842-.0276c.4616-.6304.8731-1.2952 1.226-1.9942a.076.076 0 00-.0416-.1057c-.6528-.2476-1.2743-.5495-1.8722-.8923a.077.077 0 01-.0076-.1277c.1258-.0943.2517-.1923.3718-.2914a.0743.0743 0 01.0776-.0105c3.9278 1.7933 8.18 1.7933 12.0614 0a.0739.0739 0 01.0785.0095c.1202.099.246.1981.3728.2924a.077.077 0 01-.0066.1276 12.2986 12.2986 0 01-1.873.8914.0766.0766 0 00-.0407.1067c.3604.698.7719 1.3628 1.225 1.9932a.076.076 0 00.0842.0286c1.961-.6067 3.9495-1.5219 6.0023-3.0294a.077.077 0 00.0313-.0552c.5004-5.177-.8382-9.6739-3.5485-13.6604a.061.061 0 00-.0312-.0286zM8.02 15.3312c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9555-2.4189 2.157-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.9555 2.4189-2.1569 2.4189zm7.9748 0c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9554-2.4189 2.1569-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.946 2.4189-2.1568 2.4189z"/></svg>
+                <a class="btn btn--ghost" href="https://discord.gg/BbRH3VPsZZ" target="_blank" rel="noopener">
+                    <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M20.32 4.37a19.8 19.8 0 0 0-4.93-1.51 13.78 13.78 0 0 0-.64 1.28 18.27 18.27 0 0 0-5.5 0 12.64 12.64 0 0 0-.64-1.28h-.05A19.74 19.74 0 0 0 3.63 4.37C.53 9.05-.32 13.58.1 18.06a19.9 19.9 0 0 0 6.03 3.03c.24-.33.47-.67.67-1.03a12.9 12.9 0 0 1-1.04-.5c.09-.06.17-.13.26-.19a14.2 14.2 0 0 0 12.06 0c.08.07.17.13.25.19-.33.2-.68.37-1.03.5.2.36.43.7.67 1.03a19.84 19.84 0 0 0 6.02-3.03c.5-5.18-.84-9.68-3.67-13.69zM8.02 15.33c-1.18 0-2.16-1.08-2.16-2.42s.96-2.42 2.16-2.42 2.18 1.1 2.16 2.42c0 1.34-.96 2.42-2.16 2.42zm7.97 0c-1.18 0-2.15-1.08-2.15-2.42s.95-2.42 2.15-2.42 2.18 1.1 2.16 2.42c0 1.34-.95 2.42-2.16 2.42z"/></svg>
                     Entra nel Discord
                 </a>
             </div>
 
-            <ul class="hero-tags" aria-label="In breve">
-                <li>GTA V</li>
-                <li>Twitch</li>
-                <li>Kick</li>
+            <ul class="hero__tags reveal" aria-label="Contenuti">
+                <li>Serie complete</li>
+                <li>Shorts</li>
+                <li>Live</li>
                 <li>Community</li>
             </ul>
         </section>
 
-        <!-- Social -->
-        <section id="social" class="section fade-in" data-delay="120">
-            <div class="section-head">
-                <span class="section-eyebrow">01 — Community</span>
-                <h2>Seguimi</h2>
-                <p>Tutti i canali in un posto solo: live, clip e community.</p>
+        <!-- ================= SOCIAL ================= -->
+        <section class="section" id="social" aria-labelledby="social-title">
+            <div class="section__head reveal">
+                <p class="section__kicker">01 · Seguimi</p>
+                <h2 id="social-title">Dove trovarmi</h2>
+                <p class="section__sub">Tutti i canali in un posto solo: serie, Shorts, live e community.</p>
             </div>
 
             <div class="links">
-                <a href="https://www.tiktok.com/@nezu_ita" target="_blank" rel="noopener" class="link-card" style="--accent: #00f2ea; --accent-glow: rgba(0,242,234,0.28);">
-                    <span class="link-icon">
-                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg>
+                <a class="link-card reveal" style="--accent:#FF0033" href="https://www.youtube.com/@Nezu_ITA" target="_blank" rel="noopener">
+                    <span class="link-card__icon">
+                        <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true"><path d="M23.5 6.19a3.02 3.02 0 0 0-2.12-2.14C19.5 3.55 12 3.55 12 3.55s-7.5 0-9.38.5A3.02 3.02 0 0 0 .5 6.19C0 8.07 0 12 0 12s0 3.93.5 5.81a3.02 3.02 0 0 0 2.12 2.14c1.88.5 9.38.5 9.38.5s7.5 0 9.38-.5a3.02 3.02 0 0 0 2.12-2.14C24 15.93 24 12 24 12s0-3.93-.5-5.81zM9.55 15.57V8.43L15.82 12l-6.27 3.57z"/></svg>
                     </span>
-                    <span class="link-info">
-                        <span class="link-name">TikTok</span>
-                        <span class="link-desc">@nezu_ita</span>
+                    <span class="link-card__text">
+                        <span class="link-card__name">YouTube</span>
+                        <span class="link-card__handle">@Nezu_ITA</span>
                     </span>
-                    <svg class="link-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-                    <span class="sr-only">(si apre in una nuova scheda)</span>
+                    <span class="link-card__arrow" aria-hidden="true">↗</span>
                 </a>
 
-                <a href="https://www.youtube.com/@Nezu_ITA" target="_blank" rel="noopener" class="link-card" style="--accent: #ff3b3b; --accent-glow: rgba(255,59,59,0.28);">
-                    <span class="link-icon">
-                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+                <a class="link-card reveal" style="--accent:#FE2C55" href="https://www.tiktok.com/@nezu_ita" target="_blank" rel="noopener">
+                    <span class="link-card__icon">
+                        <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/></svg>
                     </span>
-                    <span class="link-info">
-                        <span class="link-name">YouTube</span>
-                        <span class="link-desc">@Nezu_ITA</span>
+                    <span class="link-card__text">
+                        <span class="link-card__name">TikTok</span>
+                        <span class="link-card__handle">@nezu_ita</span>
                     </span>
-                    <svg class="link-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-                    <span class="sr-only">(si apre in una nuova scheda)</span>
+                    <span class="link-card__arrow" aria-hidden="true">↗</span>
                 </a>
 
-                <a href="https://www.twitch.tv/nezu_ita" target="_blank" rel="noopener" class="link-card" style="--accent: #a970ff; --accent-glow: rgba(169,112,255,0.28);">
-                    <span class="link-icon">
-                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M11.571 4.714h1.715v5.143H11.57zm4.715 0H18v5.143h-1.714zM6 0L1.714 4.286v15.428h5.143V24l4.286-4.286h3.428L22.286 12V0zm14.571 11.143l-3.428 3.428h-3.429l-3 3v-3H6.857V1.714h13.714z"/></svg>
+                <a class="link-card reveal" style="--accent:#9146FF" href="https://www.twitch.tv/nezu_ita" target="_blank" rel="noopener">
+                    <span class="link-card__icon">
+                        <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M11.57 0 2.71 4.43v15.15h5.71V24h2.86l2.86-2.86h4.29L24 15.57V0H11.57zm10.28 14.43-2.85 2.86h-5.72l-2.85 2.85v-2.85H5.14V2.86h16.71v11.57zM17.14 6.86v5.71h-2.85V6.86h2.85zm-5.71 0v5.71h-2.86V6.86h2.86z"/></svg>
                     </span>
-                    <span class="link-info">
-                        <span class="link-name">Twitch</span>
-                        <span class="link-desc">nezu_ita</span>
+                    <span class="link-card__text">
+                        <span class="link-card__name">Twitch</span>
+                        <span class="link-card__handle">nezu_ita</span>
                     </span>
-                    <svg class="link-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-                    <span class="sr-only">(si apre in una nuova scheda)</span>
+                    <span class="link-card__arrow" aria-hidden="true">↗</span>
                 </a>
 
-                <a href="https://kick.com/nezu-ita" target="_blank" rel="noopener" class="link-card" style="--accent: #53fc18; --accent-glow: rgba(83,252,24,0.24);">
-                    <span class="link-icon">
-                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 2h16c1.1 0 2 .9 2 2v16c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2zm4.5 6.5v9h2.25v-5.5l2.75 3.25h1.5l-3-3.5 2.75-3.25h-1.5l-2.25 2.5v-2.5h-2.5z"/></svg>
+                <a class="link-card reveal" style="--accent:#5865F2" href="https://discord.gg/BbRH3VPsZZ" target="_blank" rel="noopener">
+                    <span class="link-card__icon">
+                        <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true"><path d="M20.32 4.37a19.8 19.8 0 0 0-4.93-1.51 13.78 13.78 0 0 0-.64 1.28 18.27 18.27 0 0 0-5.5 0 12.64 12.64 0 0 0-.64-1.28h-.05A19.74 19.74 0 0 0 3.63 4.37C.53 9.05-.32 13.58.1 18.06a19.9 19.9 0 0 0 6.03 3.03c.24-.33.47-.67.67-1.03a12.9 12.9 0 0 1-1.04-.5c.09-.06.17-.13.26-.19a14.2 14.2 0 0 0 12.06 0c.08.07.17.13.25.19-.33.2-.68.37-1.03.5.2.36.43.7.67 1.03a19.84 19.84 0 0 0 6.02-3.03c.5-5.18-.84-9.68-3.67-13.69zM8.02 15.33c-1.18 0-2.16-1.08-2.16-2.42s.96-2.42 2.16-2.42 2.18 1.1 2.16 2.42c0 1.34-.96 2.42-2.16 2.42zm7.97 0c-1.18 0-2.15-1.08-2.15-2.42s.95-2.42 2.15-2.42 2.18 1.1 2.16 2.42c0 1.34-.95 2.42-2.16 2.42z"/></svg>
                     </span>
-                    <span class="link-info">
-                        <span class="link-name">Kick</span>
-                        <span class="link-desc">nezu-ita</span>
+                    <span class="link-card__text">
+                        <span class="link-card__name">Discord</span>
+                        <span class="link-card__handle">La community</span>
                     </span>
-                    <svg class="link-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-                    <span class="sr-only">(si apre in una nuova scheda)</span>
+                    <span class="link-card__arrow" aria-hidden="true">↗</span>
                 </a>
 
-                <a href="https://www.instagram.com/andrea_alii" target="_blank" rel="noopener" class="link-card" style="--accent: #e1306c; --accent-glow: rgba(225,48,108,0.28);">
-                    <span class="link-icon">
-                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+                <a class="link-card reveal" style="--accent:#E1306C" href="https://www.instagram.com/nezu_ita/" target="_blank" rel="noopener">
+                    <span class="link-card__icon">
+                        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.6" cy="6.4" r="1.15" fill="currentColor" stroke="none"/></svg>
                     </span>
-                    <span class="link-info">
-                        <span class="link-name">Instagram</span>
-                        <span class="link-desc">@andrea_alii</span>
+                    <span class="link-card__text">
+                        <span class="link-card__name">Instagram</span>
+                        <span class="link-card__handle">@nezu_ita</span>
                     </span>
-                    <svg class="link-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-                    <span class="sr-only">(si apre in una nuova scheda)</span>
+                    <span class="link-card__arrow" aria-hidden="true">↗</span>
                 </a>
 
-                <a href="https://discord.gg/kYhjKGtrPJ" target="_blank" rel="noopener" class="link-card" style="--accent: #8b95ff; --accent-glow: rgba(88,101,242,0.3);">
-                    <span class="link-icon">
-                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.317 4.3698a19.7913 19.7913 0 00-4.8851-1.5152.0741.0741 0 00-.0785.0371c-.211.3753-.4447.8648-.6083 1.2495-1.8447-.2762-3.68-.2762-5.4868 0-.1636-.3933-.4058-.8742-.6177-1.2495a.077.077 0 00-.0785-.037 19.7363 19.7363 0 00-4.8852 1.515.0699.0699 0 00-.0321.0277C.5334 9.0458-.319 13.5799.0992 18.0578a.0824.0824 0 00.0312.0561c2.0528 1.5076 4.0413 2.4228 5.9929 3.0294a.0777.0777 0 00.0842-.0276c.4616-.6304.8731-1.2952 1.226-1.9942a.076.076 0 00-.0416-.1057c-.6528-.2476-1.2743-.5495-1.8722-.8923a.077.077 0 01-.0076-.1277c.1258-.0943.2517-.1923.3718-.2914a.0743.0743 0 01.0776-.0105c3.9278 1.7933 8.18 1.7933 12.0614 0a.0739.0739 0 01.0785.0095c.1202.099.246.1981.3728.2924a.077.077 0 01-.0066.1276 12.2986 12.2986 0 01-1.873.8914.0766.0766 0 00-.0407.1067c.3604.698.7719 1.3628 1.225 1.9932a.076.076 0 00.0842.0286c1.961-.6067 3.9495-1.5219 6.0023-3.0294a.077.077 0 00.0313-.0552c.5004-5.177-.8382-9.6739-3.5485-13.6604a.061.061 0 00-.0312-.0286zM8.02 15.3312c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9555-2.4189 2.157-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.9555 2.4189-2.1569 2.4189zm7.9748 0c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9554-2.4189 2.1569-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.946 2.4189-2.1568 2.4189z"/></svg>
+                <a class="link-card reveal" style="--accent:#53FC18" href="https://kick.com/nezu-ita" target="_blank" rel="noopener">
+                    <span class="link-card__icon">
+                        <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M2 2h6v6h3V5h3V2h8v6h-3v3h-3v2h3v3h3v6h-8v-3h-3v-3H8v6H2V2z"/></svg>
                     </span>
-                    <span class="link-info">
-                        <span class="link-name">Discord</span>
-                        <span class="link-desc">Entra nel server</span>
+                    <span class="link-card__text">
+                        <span class="link-card__name">Kick</span>
+                        <span class="link-card__handle">nezu-ita</span>
                     </span>
-                    <svg class="link-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
-                    <span class="sr-only">(si apre in una nuova scheda)</span>
+                    <span class="link-card__arrow" aria-hidden="true">↗</span>
                 </a>
             </div>
         </section>
 
-        <!-- Setup -->
-        <section id="setup" class="section fade-in" data-delay="200">
-            <div class="section-head">
-                <span class="section-eyebrow">02 — Setup</span>
-                <h2>Il mio setup</h2>
-                <p>Dal PC fisso del 2017 al portatile con cui vado in live oggi.</p>
+        <!-- ================= SETUP ================= -->
+        <section class="section" id="setup" aria-labelledby="setup-title">
+            <div class="section__head reveal">
+                <p class="section__kicker">02 · Setup</p>
+                <h2 id="setup-title">Il PC dei sogni</h2>
+                <p class="section__sub">La configurazione che sto costruendo pezzo dopo pezzo, con l'aiuto della community.</p>
             </div>
 
-            <div class="setup-grid">
-                <article class="spec-card spec-retired">
-                    <header class="spec-head">
-                        <span class="spec-icon" aria-hidden="true">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>
-                        </span>
-                        <div class="spec-titles">
-                            <h3 class="spec-title">PC fisso (2017)</h3>
-                            <span class="spec-sub">Il PC che mi ha fatto iniziare</span>
-                        </div>
-                        <span class="spec-tag spec-tag-retired">In pensione</span>
-                    </header>
-                    <ul class="spec-list">
-                        <li><span class="spec-name">CPU</span><span class="spec-value">Intel Core i5-7500</span></li>
-                        <li><span class="spec-name">GPU</span><span class="spec-value">NVIDIA GTX 1060 3GB</span></li>
-                        <li><span class="spec-name">RAM</span><span class="spec-value">16 GB DDR4 2400</span></li>
-                        <li><span class="spec-name">Mobo</span><span class="spec-value">MSI B250M Bazooka</span></li>
-                        <li><span class="spec-name">SSD</span><span class="spec-value">Kingston 120 GB</span></li>
-                        <li><span class="spec-name">HDD</span><span class="spec-value">WD 1 TB</span></li>
-                        <li><span class="spec-name">SO</span><span class="spec-value">Windows 10 Home</span></li>
-                    </ul>
-                    <p class="spec-foot">Ha dato tutto: ora è il momento di aggiornarlo. 🚀</p>
-                </article>
-
-                <article class="spec-card spec-live">
-                    <header class="spec-head">
-                        <span class="spec-icon" aria-hidden="true">
-                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5" width="16" height="11" rx="2"/><path d="M2 19h20"/></svg>
-                        </span>
-                        <div class="spec-titles">
-                            <h3 class="spec-title">PC delle live</h3>
-                            <span class="spec-sub">Lenovo IdeaPad Slim 3 15IAH8</span>
-                        </div>
-                        <span class="spec-tag spec-tag-live"><span class="tag-dot" aria-hidden="true"></span>Attuale</span>
-                    </header>
-                    <ul class="spec-list">
-                        <li><span class="spec-name">CPU</span><span class="spec-value">Intel Core i5-12450H (8C/12T)</span></li>
-                        <li><span class="spec-name">GPU</span><span class="spec-value">Intel UHD Graphics</span></li>
-                        <li><span class="spec-name">RAM</span><span class="spec-value">16 GB LPDDR5-4800</span></li>
-                        <li><span class="spec-name">SSD</span><span class="spec-value">Micron 512 GB NVMe</span></li>
-                        <li><span class="spec-name">Display</span><span class="spec-value">15.6" Full HD IPS</span></li>
-                        <li><span class="spec-name">SO</span><span class="spec-value">Windows 11 Home</span></li>
-                    </ul>
-                    <p class="spec-foot">Streaming OBS a 720p60 con encoder QuickSync. 🎥</p>
-                </article>
-            </div>
-        </section>
-
-        <!-- Supporto -->
-        <section id="supporta" class="section fade-in" data-delay="280">
-            <div class="section-head">
-                <span class="section-eyebrow">03 — Supporto</span>
-                <h2>Supporta il nuovo PC</h2>
-                <p>Un contributo alla volta, ricostruiamo il setup da gaming.</p>
-            </div>
-
-            <div class="support-card" id="supportCard">
-                <div class="support-intro">
-                    <div class="support-art" aria-hidden="true">
-                        <div class="support-art-glow"></div>
-                        <svg viewBox="0 0 120 100" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <rect x="15" y="10" width="90" height="55" rx="4" stroke="#FF2B34" stroke-width="2.5" fill="rgba(255,43,52,0.08)"/>
-                            <rect x="22" y="17" width="76" height="41" rx="2" fill="#141519"/>
-                            <rect x="26" y="21" width="15" height="15" rx="1" fill="rgba(56,225,255,0.3)"/>
-                            <rect x="44" y="21" width="15" height="15" rx="1" fill="rgba(255,43,52,0.3)"/>
-                            <rect x="62" y="21" width="15" height="15" rx="1" fill="rgba(255,223,0,0.3)"/>
-                            <rect x="80" y="21" width="15" height="15" rx="1" fill="rgba(83,252,24,0.3)"/>
-                            <rect x="26" y="39" width="69" height="14" rx="1" fill="rgba(255,255,255,0.05)"/>
-                            <path d="M50 65 L70 65 L66 78 L54 78 Z" fill="rgba(255,43,52,0.15)" stroke="#FF2B34" stroke-width="1.5"/>
-                            <rect x="48" y="78" width="24" height="3" rx="1.5" fill="#FF2B34"/>
-                            <rect x="30" y="85" width="60" height="8" rx="2" fill="rgba(255,43,52,0.1)" stroke="rgba(255,43,52,0.4)" stroke-width="1"/>
-                            <circle cx="20" cy="37" r="2" fill="#38E1FF" class="pc-light-1"/>
-                            <circle cx="100" cy="37" r="2" fill="#FF2B34" class="pc-light-2"/>
-                            <circle cx="60" cy="90" r="1.5" fill="#FFDF00" class="pc-light-3"/>
-                        </svg>
-                    </div>
-
-                    <span class="support-badge">
-                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3l2.2 5.6L20 11l-5.8 2.4L12 19l-2.2-5.6L4 11l5.8-2.4z"/></svg>
-                        Nuovo setup gaming
-                    </span>
-
-                    <h3 class="support-title">Un PC per streammare e giocare</h3>
-                    <p class="support-desc">Il PC fisso del 2017 ha dato tutto. Con il tuo aiuto arrivo a una macchina che regge live fluide, GTA V e editing senza compromessi.</p>
-
-                    <div class="progress-block">
-                        <div class="progress-header">
-                            <span class="progress-label">Raccolti</span>
-                            <span class="progress-amount"><strong id="raisedAmount">535€</strong> <span id="goalAmount">/ 3000€</span></span>
-                        </div>
-                        <div class="progress-track" id="progressTrack" role="progressbar" aria-label="Raccolta fondi per il nuovo PC" aria-valuemin="0" aria-valuemax="3000" aria-valuenow="535">
-                            <div class="progress-fill" id="progressFill" data-raised="535" data-goal="3000" style="width:18%">
-                                <span class="progress-shine"></span>
-                            </div>
-                        </div>
-                        <div class="progress-footer">
-                            <span class="progress-pct" id="progressPct">18%</span>
-                            <span class="progress-left" id="progressLeft">Mancano 2.465€</span>
-                        </div>
-                    </div>
-
-                    <a href="https://streamelements.com/nezu_ita/tip" target="_blank" rel="noopener" class="donate-btn" id="donateBtn">
-                        <svg class="donate-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7-4.35-7-9a4 4 0 017-2.65A4 4 0 0119 11c0 4.65-7 9-7 9z"/></svg>
-                        <span>Dona ora</span>
-                        <span class="btn-shine" aria-hidden="true"></span>
-                    </a>
-                    <p class="support-note">Pagamento sicuro via StreamElements · PayPal</p>
+            <div class="specs reveal">
+                <div class="spec">
+                    <span class="spec__label">CPU</span>
+                    <span class="spec__value">AMD Ryzen 7 9800X3D</span>
+                    <span class="spec__price">~485€</span>
                 </div>
-
-                <div class="support-config">
-                    <div class="config-head">
-                        <div>
-                            <span class="config-title">Configurazione del nuovo PC</span>
-                            <span class="config-sub">9 componenti selezionati</span>
-                        </div>
-                        <span class="config-total">≈ 3.193€</span>
-                    </div>
-                    <ul class="config-list">
-                        <li><span class="config-name">AMD Ryzen 7 9800X3D</span><span class="config-price">453,62€</span></li>
-                        <li><span class="config-name">Palit RTX 5070 Ti 16GB</span><span class="config-price">1.333,37€</span></li>
-                        <li><span class="config-name">RAM Kingston 32GB DDR5 6000</span><span class="config-price">649€</span></li>
-                        <li><span class="config-name">SSD Lexar NM990 2TB PCIe 5.0</span><span class="config-price">308,99€</span></li>
-                        <li><span class="config-name">MSI B850 Gaming Plus WiFi6E</span><span class="config-price">201,61€</span></li>
-                        <li><span class="config-name">Corsair 3500X LX-R RGB</span><span class="config-price">90,73€</span></li>
-                        <li><span class="config-name">Deepcool AG620 G2 ARGB</span><span class="config-price">42,99€</span></li>
-                        <li><span class="config-name">MSI MAG A850GL 850W Gold</span><span class="config-price">95,68€</span></li>
-                        <li><span class="config-name">Ventola Corsair RS120 ARGB</span><span class="config-price">17,90€</span></li>
-                    </ul>
-                    <a href="https://www.pccomponentes.it/configuratore/C5420d349" target="_blank" rel="noopener" class="config-link">
-                        Vedi configurazione completa
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
-                        <span class="sr-only">(si apre in una nuova scheda)</span>
-                    </a>
+                <div class="spec">
+                    <span class="spec__label">GPU</span>
+                    <span class="spec__value">NVIDIA RTX 5070 Ti</span>
+                    <span class="spec__price">~1.050€</span>
+                </div>
+                <div class="spec">
+                    <span class="spec__label">Scheda madre</span>
+                    <span class="spec__value">MSI MAG B850 Tomahawk MAX WiFi</span>
+                    <span class="spec__price">~255€</span>
+                </div>
+                <div class="spec">
+                    <span class="spec__label">RAM</span>
+                    <span class="spec__value">32GB DDR5 6000 CL30</span>
+                    <span class="spec__price">~560€</span>
+                </div>
+                <div class="spec">
+                    <span class="spec__label">SSD</span>
+                    <span class="spec__value">2TB NVMe Gen5</span>
+                    <span class="spec__price">~300€</span>
+                </div>
+                <div class="spec">
+                    <span class="spec__label">Alimentatore</span>
+                    <span class="spec__value">Corsair RM850x ATX 3.1</span>
+                    <span class="spec__price">~140€</span>
+                </div>
+                <div class="spec">
+                    <span class="spec__label">Case + AIO</span>
+                    <span class="spec__value">Lian Li Lancool 217 + Arctic Liquid Freezer III Pro 360</span>
+                    <span class="spec__price">~210€</span>
                 </div>
             </div>
+
+            <p class="setup__total reveal">Totale stimato <strong>~3.000€</strong> <span>(prezzi PcComponentes, luglio 2026)</span></p>
         </section>
 
-        <footer class="footer">
-            <p>Nezu Content Creator © <span id="year">2026</span></p>
-            <a href="#top" class="back-top">Torna su <span aria-hidden="true">↑</span></a>
-        </footer>
+        <!-- ================= SUPPORTO ================= -->
+        <section class="section" id="supporto" aria-labelledby="supporto-title">
+            <div class="support reveal">
+                <p class="section__kicker">03 · Supporto</p>
+                <h2 id="supporto-title">Aiutami a costruire il nuovo PC</h2>
+                <p class="support__desc">
+                    Il PC fisso del 2017 ha dato tutto. Le donazioni sono conservate per il futuro PC: live fluide, registrazioni e montaggio senza compromessi.
+                </p>
+
+                <div class="progress" role="progressbar" aria-label="Raccolta per il nuovo PC" aria-valuemin="0" aria-valuemax="3000" aria-valuenow="680" data-raised="680" data-goal="3000">
+                    <div class="progress__bar" style="width:23%"></div>
+                </div>
+                <div class="progress__meta">
+                    <span><strong class="js-raised">680€</strong> raccolti</span>
+                    <span class="progress__pct js-pct">23%</span>
+                    <span>obiettivo <strong>3.000€</strong></span>
+                </div>
+                <p class="progress__missing">Mancano <strong class="js-missing">2.320€</strong> al traguardo 💪</p>
+
+                <div class="support__actions">
+                    <a class="btn btn--donate" href="https://streamelements.com/nezu_ita/tip" target="_blank" rel="noopener">
+                        <svg viewBox="0 0 24 24" width="19" height="19" fill="currentColor" aria-hidden="true"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+                        Dona con PayPal
+                    </a>
+                    <a class="btn btn--ghost" href="https://streamelements.com/nezu_ita/tip" target="_blank" rel="noopener">Altri metodi</a>
+                </div>
+                <p class="support__note">Donazioni gestite in sicurezza da StreamElements · anche 1€ fa la differenza ❤️</p>
+            </div>
+        </section>
+
     </main>
+
+    <footer class="footer">
+        <p>© <span id="year">2026</span> Nezu_ITA · Fatto con ❤️ per la community</p>
+        <p class="footer__note">Setup attuale: portatile da gaming · Live e registrazioni a 1080p60 con QuickSync. 🎥</p>
+        <p class="footer__note"><a href="privacy.html">Privacy e cookie</a></p>
+    </footer>
 
     <script src="script.js" defer></script>
 </body>
